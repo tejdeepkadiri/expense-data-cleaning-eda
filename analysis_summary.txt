@@ -1,0 +1,13 @@
+Analysis completed successfully.
+Raw records: 16
+Clean records: 14
+Total expense: 2338.00
+
+     category  amount
+    Transport   735.0
+     Shopping   449.0
+         Food   445.0
+    Utilities   299.0
+Entertainment   220.0
+    Education   130.0
+Uncategorized    60.0

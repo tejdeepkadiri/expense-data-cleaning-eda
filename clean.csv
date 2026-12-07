@@ -1,0 +1,15 @@
+date,category,description,amount,payment_method
+2026-01-03,Food,Breakfast,120.0,Upi
+2026-01-04,Transport,Bus pass,450.0,Upi
+2026-01-05,Education,Notebook,85.0,Cash
+2026-01-06,Shopping,Phone case,299.0,Card
+2026-01-07,Uncategorized,Snacks,60.0,Cash
+2026-01-08,Food,Lunch,145.0,Upi
+2026-01-09,Entertainment,Movie ticket,220.0,Card
+2026-01-10,Transport,Auto fare,140.0,Cash
+2026-01-11,Food,Dinner,180.0,Upi
+2026-01-12,Utilities,Mobile recharge,299.0,Upi
+2026-01-13,Education,Printouts,45.0,Cash
+2026-01-14,Shopping,Stationery,150.0,Card
+2026-01-15,Food,Coffee,0.0,Cash
+2026-01-16,Transport,Metro,145.0,Cash

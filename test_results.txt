@@ -1,0 +1,11 @@
+test_all_amounts_missing_falls_back_to_zero (test_expense_analysis.ExpenseCleaningTests.test_all_amounts_missing_falls_back_to_zero) ... ok
+test_empty_input_with_required_columns (test_expense_analysis.ExpenseCleaningTests.test_empty_input_with_required_columns) ... ok
+test_missing_amount_uses_median (test_expense_analysis.ExpenseCleaningTests.test_missing_amount_uses_median) ... ok
+test_missing_required_column_raises_error (test_expense_analysis.ExpenseCleaningTests.test_missing_required_column_raises_error) ... ok
+test_normal_cleaning_and_duplicate_removal (test_expense_analysis.ExpenseCleaningTests.test_normal_cleaning_and_duplicate_removal) ... ok
+test_zero_amount_is_valid (test_expense_analysis.ExpenseCleaningTests.test_zero_amount_is_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.051s
+
+OK
